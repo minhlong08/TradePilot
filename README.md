@@ -1,8 +1,8 @@
-# TradeWise
+# TradePilot
 
 **Personalized Investment Portfolio Management Platform**
 
-**TradeWise** is a personalized investment portfolio management platform built with **Python (Django)** and **JavaScript (React)**, offering real-time stock tracking, historical data visualization, news insights, and AI-powered financial consultation and trend forecasting through API integration, simplifying complex financial decisions for investors.
+**TradePilot** is a personalized investment portfolio management platform built with **Python (Django)** and **JavaScript (React)**, offering real-time stock tracking, historical data visualization, news insights, and AI-powered financial consultation and trend forecasting through API integration, simplifying complex financial decisions for investors.
 
 ![](/static/main.png)
 ![](/static/quote.png)
@@ -12,7 +12,7 @@
 ---
 ## Features
 
-**TradeWise** is a comprehensive platform designed to help users manage their investments effectively with cutting-edge tools and insights. Explore the key features that make TradeWise your go-to investment management solution:
+**TradePilot** is a comprehensive platform designed to help users manage their investments effectively with cutting-edge tools and insights. Explore the key features that make TradePilot your go-to investment management solution:
 
 ### Real-Time Stock Quotes
 - Access instant stock prices from **Twelve Data API** to make informed decisions.
@@ -46,8 +46,8 @@
 1. **(Optional)** Install **Docker Desktop** on your system.
 2. **Clone the repository:**
    ```bash
-   git clone https://github.com/hiepnguyendudc2005/TradeWise.git
-   cd TradeWise
+   git clone https://github.com/minhlong08/TradePilot.git
+   cd TradePilot
     ```
 3. **Configure environment variables:**
 - Add the following variables to a .env file:
@@ -142,7 +142,7 @@ The client will be available at http://localhost:5173 and the server API at http
 ---
 ## Technologies
 
-**TradeWise** is built with a modern tech stack that ensures a responsive, scalable, and user-friendly experience. Here's an overview of the technologies powering the platform:
+**TradePilot** is built with a modern tech stack that ensures a responsive, scalable, and user-friendly experience. Here's an overview of the technologies powering the platform:
 
 ### Front-End
 - **React.js**: Enables a dynamic and interactive user interface with seamless navigation.
@@ -252,7 +252,7 @@ These technologies work together to deliver a high-performing, feature-rich plat
 │   ├── /tradewise: Django app directory
 │   │   ├── __init__.py (default): Marks the folder as a Python package
 │   │   ├── admin.py: Admin interface configurations
-│   │   ├── apps.py (default): Configuration for the tradewise app
+│   │   ├── apps.py (default): Configuration for the tradepilot app
 │   │   ├── helpers.py: Utility functions for the server
 │   │   ├── models.py: Database models for the app (MODELS)
 │   │   ├── prompt.py: Text Prompt to improve conversation with Chatbot
@@ -271,23 +271,6 @@ These technologies work together to deliver a high-performing, feature-rich plat
 ├── docker-compose.yml: Defines multi-container setup for the client and server
 └── README.md: Documentation for the project
 ```
-
-
----
-## License
-    Copyright [2024] [Hiep Nguyen]
-
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-        http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
 
 ---
 ## Contribution
