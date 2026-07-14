@@ -110,12 +110,12 @@ class UserAuthTestCase(TestCase):
         self.client.login(username="testuser", password="testpassword")
         response = self.client.get(self.index_url)
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json().get("message"), "Welcome to Tradewise! You have no stocks yet.")
+        self.assertEqual(response.json().get("message"), "Welcome to TradePilot! You have no stocks yet.")
     
     def test_index_not_logined(self):
         response = self.client.get(self.index_url)
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json().get("message"), "Welcome to Tradewise!")
+        self.assertEqual(response.json().get("message"), "Welcome to TradePilot!")
 
     def test_quote(self):
         response = self.client.post(self.quote_url, {

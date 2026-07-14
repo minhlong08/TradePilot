@@ -4,11 +4,6 @@
 
 **TradePilot** is a personalized investment portfolio management platform built with **Python (Django)** and **JavaScript (React)**, offering real-time stock tracking, historical data visualization, news insights, and AI-powered financial consultation and trend forecasting through API integration, simplifying complex financial decisions for investors.
 
-![](/static/main.png)
-![](/static/quote.png)
-[Click Here to Watch Video Demo](https://youtu.be/Gcb93llG8d0)
-
-
 ---
 ## Features
 

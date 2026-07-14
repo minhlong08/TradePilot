@@ -44,7 +44,7 @@ export default function Index({ isAuthenticated, dataUser, cash }) {
         <div className="content">
             <Row>
                 <Col>
-                    <h2>TradeWise</h2>
+                    <h2>TradePilot</h2>
                     <p>Comprehensive <b><i>Stock Portfolio</i></b> Management Platform</p>
                 </Col>
                 {isAuthenticated && (

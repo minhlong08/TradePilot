@@ -17,7 +17,7 @@ export default function Chatbot({ tempTransactions, cash, dataUser }) {
             })
             .catch(() => {
                 setMessages([
-                    { role: 'assistant', content: 'Welcome to TradeWise! How can I assist you today?' }
+                    { role: 'assistant', content: 'Welcome to TradePilot! How can I assist you today?' }
                 ]);
             });
     };
@@ -102,7 +102,7 @@ export default function Chatbot({ tempTransactions, cash, dataUser }) {
                 type="text"
                 value={message}
                 onChange={e => setMessage(e.target.value)}
-                placeholder="Message TradeWise..."
+                placeholder="Message TradePilot..."
                 onKeyPress={e => e.key === 'Enter' && sendMessage()}
                 className="chatbot-input"
             />

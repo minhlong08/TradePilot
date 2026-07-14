@@ -41,7 +41,7 @@ def index(request):
     in_user = request.user
     if in_user.is_authenticated:  
         if in_user.groups.filter(name='Expert').exists():
-            return view_message('Welcome to Tradewise! You are an Expert user.')
+            return view_message('Welcome to TradePilot! You are an Expert user.')
         else:      
             profile = Profile.objects.get(user=in_user)
             transaction = Transaction.objects.filter(user=profile)
@@ -88,10 +88,10 @@ def index(request):
                         data.append({'symbol': symbol, 'shares': shares, 'price': price})
             cache.set(cache_key, json.dumps(data), timeout=300)
             if not data:
-                return view_message('Welcome to Tradewise! You have no stocks yet.')
+                return view_message('Welcome to TradePilot! You have no stocks yet.')
             return JsonResponse(data, safe=False)
     
-    return view_message('Welcome to Tradewise!')
+    return view_message('Welcome to TradePilot!')
 
 
 # temp_transactions
